@@ -14,16 +14,15 @@ function AoC2026Day01B(_input) {
 }
 
 function AoC2026Day01Solve(_input, _dir) {
-	input = _input;
 	dir = _dir;
 	
-	var _maxId = script_execute_ext(max, input);
-	counts = array_create(_maxId + 1, 0);
-	array_foreach(input, function(_id) {
+	var _maxId = script_execute_ext(max, _input);
+	counts = array_create(_maxId + 1);
+	array_foreach(_input, function(_id) {
 		counts[_id]++;
 	});
 	
-	ids = array_unique(input);
+	ids = array_unique(_input);
 	array_sort(ids, function(_a, _b) {
 		return (sign(counts[_a] - counts[_b]) * dir);
 	});

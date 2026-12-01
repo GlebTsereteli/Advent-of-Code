@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scrUtility",
   "parent":{
-    "name":"Advent of Code",
-    "path":"Advent of Code.yyp",
+    "name":"Core",
+    "path":"folders/Core.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",
