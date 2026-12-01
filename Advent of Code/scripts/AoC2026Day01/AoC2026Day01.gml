@@ -17,14 +17,15 @@ function AoC2026Day01Solve(_input, _dir) {
 	input = _input;
 	dir = _dir;
 	
-	counts = DSMap();
+	var _maxId = script_execute_ext(max, input);
+	counts = array_create(_maxId + 1, 0);
 	array_foreach(input, function(_id) {
-		counts[? _id] = (counts[? _id] ?? 0) + 1;
+		counts[_id]++;
 	});
 	
 	ids = array_unique(input);
 	array_sort(ids, function(_a, _b) {
-		return (sign(counts[? _a] - counts[? _b]) * dir);
+		return (sign(counts[_a] - counts[_b]) * dir);
 	});
 	
 	return (ids[0] * ids[1] * ids[2]);
