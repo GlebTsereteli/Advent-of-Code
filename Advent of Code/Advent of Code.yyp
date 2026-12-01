@@ -1,0 +1,44 @@
+{
+  "$GMProject":"v1",
+  "%Name":"Advent of Code",
+  "AudioGroups":[
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":1,
+  "Folders":[
+    {"$GMFolder":"","%Name":"2026","folderPath":"folders/2026.yy","name":"2026","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"01","folderPath":"folders/2026/01.yy","name":"01","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Core","folderPath":"folders/Core.yy","name":"Core","resourceType":"GMFolder","resourceVersion":"2.0",},
+  ],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[
+    {"$GMIncludedFile":"","%Name":"01 Input.txt","CopyToMask":-1,"filePath":"datafiles/2026","name":"01 Input.txt","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
+    {"$GMIncludedFile":"","%Name":"01 Sample.txt","CopyToMask":-1,"filePath":"datafiles/2026","name":"01 Sample.txt","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
+  ],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2026.1.1.34",
+  },
+  "name":"Advent of Code",
+  "resources":[
+    {"id":{"name":"objAoC","path":"objects/objAoC/objAoC.yy",},},
+    {"id":{"name":"rmAoC","path":"rooms/rmAoC/rmAoC.yy",},},
+    {"id":{"name":"AoC2026Day01","path":"scripts/AoC2026Day01/AoC2026Day01.yy",},},
+    {"id":{"name":"scrAoC","path":"scripts/scrAoC/scrAoC.yy",},},
+    {"id":{"name":"scrUtility","path":"scripts/scrUtility/scrUtility.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"rmAoC","path":"rooms/rmAoC/rmAoC.yy",},},
+  ],
+  "templateType":"game",
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}

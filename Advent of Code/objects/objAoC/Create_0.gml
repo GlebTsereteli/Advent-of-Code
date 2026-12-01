@@ -1,0 +1,3 @@
+
+AoC();
+game_end();
