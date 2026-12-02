@@ -8,11 +8,12 @@ function AoC2026Day01(_filename) {
 		counts[_id]++;
 	});
 	ids = array_unique(_input);
-	
-	return {
-		a: AoCPart(AoC2026Day01Solve, -1),
-		b: AoCPart(AoC2026Day01Solve, +1),
-	};
+}
+function AoC2026Day01A() {
+	return AoC2026Day01Solve(-1);
+}
+function AoC2026Day01B() {
+	return AoC2026Day01Solve(+1);
 }
 
 function AoC2026Day01Solve(_dir) {
