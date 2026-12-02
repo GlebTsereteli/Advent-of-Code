@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"AoC2026DayXX",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"AoC2026DayXX",
+  "parent":{
+    "name":"2026",
+    "path":"folders/Years/2026.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

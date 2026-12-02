@@ -16,16 +16,22 @@ function InputString(_filename) {
 	return _string;
 }
 function InputArrayString(_filename) {
-	var _string = InputString(_filename);
-	return array_map(string_split(string_replace_all(_string, "\r", ""), "\n", true), function(_string) {
-		return string_trim(_string);
-	});
+	return StringExplode(InputString(_filename));
 }
 function InputArrayReal(_filename) {
 	var _string = InputString(_filename);
 	return array_map(string_split(string_replace_all(_string, "\r", ""), "\n", true), function(_string) {
 		return real(string_trim(_string));
 	});
+}
+
+function StringExplode(_string) {
+	var _n = string_length(_string);
+	var _array = array_create(_n);
+	for (var _i = 0; _i < _n; _i++) {
+		_array[_i] = string_char_at(_string, _i + 1);
+	}
+	return _array;
 }
 
 // Coms
@@ -46,4 +52,9 @@ function DSMap() {
 	static _map = ds_map_create();
 	ds_map_clear(_map);
 	return _map;
+}
+
+// Misc
+function Mod2(_value, _mod) {
+	return (_value - (floor(_value / _mod) * _mod));
 }
