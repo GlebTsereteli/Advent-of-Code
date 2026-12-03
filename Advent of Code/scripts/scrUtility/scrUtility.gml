@@ -18,11 +18,17 @@ function InputString(_filename) {
 function InputArrayString(_filename) {
 	return StringExplode(InputString(_filename));
 }
-function InputArrayReal(_filename) {
+function InputLines(_filename) {
 	var _string = InputString(_filename);
-	return array_map(string_split(string_replace_all(_string, "\r", ""), "\n", true), function(_string) {
+	return string_split(string_replace_all(_string, "\r", ""), "\n", true);
+}
+function InputArrayReal(_filename) {
+	return array_map(InputLines(_filename), function(_string) {
 		return real(string_trim(_string));
 	});
+}
+function InputGrid(_filename) {
+	return array_map(InputLines(_filename), StringExplode);
 }
 
 function StringExplode(_string) {

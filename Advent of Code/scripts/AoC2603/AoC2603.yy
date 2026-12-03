@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"AoC26XX",
+  "%Name":"AoC2603",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"AoC26XX",
+  "name":"AoC2603",
   "parent":{
     "name":"2026",
     "path":"folders/Years/2026.yy",
