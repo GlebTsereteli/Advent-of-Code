@@ -30,9 +30,9 @@
   "resources":[
     {"id":{"name":"objAoC","path":"objects/objAoC/objAoC.yy",},},
     {"id":{"name":"rmAoC","path":"rooms/rmAoC/rmAoC.yy",},},
-    {"id":{"name":"AoC2026Day01","path":"scripts/AoC2026Day01/AoC2026Day01.yy",},},
-    {"id":{"name":"AoC2026Day02","path":"scripts/AoC2026Day02/AoC2026Day02.yy",},},
-    {"id":{"name":"AoC2026DayXX","path":"scripts/AoC2026DayXX/AoC2026DayXX.yy",},},
+    {"id":{"name":"AoC2601","path":"scripts/AoC2601/AoC2601.yy",},},
+    {"id":{"name":"AoC2602","path":"scripts/AoC2602/AoC2602.yy",},},
+    {"id":{"name":"AoC26XX","path":"scripts/AoC26XX/AoC26XX.yy",},},
     {"id":{"name":"scrAoC","path":"scripts/scrAoC/scrAoC.yy",},},
     {"id":{"name":"scrUtility","path":"scripts/scrUtility/scrUtility.yy",},},
   ],

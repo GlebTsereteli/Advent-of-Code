@@ -1,5 +1,5 @@
 
-function AoC2026Day01(_filename) {
+function AoC2601(_filename) {
 	var _input = InputArrayReal(_filename);
 	
 	var _maxId = script_execute_ext(max, _input);
@@ -9,14 +9,14 @@ function AoC2026Day01(_filename) {
 	});
 	ids = array_unique(_input);
 }
-function AoC2026Day01A() {
-	return AoC2026Day01Solve(-1);
+function AoC2601A() {
+	return AoC2601Solve(-1);
 }
-function AoC2026Day01B() {
-	return AoC2026Day01Solve(+1);
+function AoC2601B() {
+	return AoC2601Solve(+1);
 }
 
-function AoC2026Day01Solve(_dir) {
+function AoC2601Solve(_dir) {
 	dir = _dir;
 	
 	array_sort(ids, function(_a, _b) {

@@ -1,7 +1,7 @@
 
 function AoC(_year = current_year, _day = current_day, _sample = false) {
 	var _dayString = string_replace_all(string_format(_day, 2, 0), " ", "0");
-	var _name = $"AoC{_year}Day{_dayString}";
+	var _name = $"AoC{_year mod 100}{_dayString}";
 	
 	var _setup = AoCGetFunc(_name);
 	var _funcA = AoCGetFunc($"{_name}A");
